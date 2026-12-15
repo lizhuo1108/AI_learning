@@ -2,9 +2,9 @@
 
 ## 1. Project Overview
 
-This is a self-directed machine learning project exploring the subseasonal predictability of tropical outgoing longwave radiation (OLR) anomalies using ridge regression.
+This is a self-directed learning project designed to help me gain hands-on experience with the machine learning workflow, including data preprocessing, feature engineering, model training, hyperparameter tuning, and forecast evaluation.
 
-The objective is to investigate whether the historical evolution of tropical convection and large-scale atmospheric circulation can provide useful information for predicting future tropical OLR anomalies.
+As a practical application, I developed ridge regression models to explore the subseasonal predictability of tropical outgoing longwave radiation (OLR) anomalies using historical tropical convection and atmospheric circulation anomalies as predictors.
 
 ---
 
